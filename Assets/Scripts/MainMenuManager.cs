@@ -5,7 +5,6 @@ public class MainMenuManager : MonoBehaviour
 {
     public void KlikNewGame()
     {
-        // Ubah tulisan "SampleScene" menjadi "Scene" sesuai dengan yang ada di daftar
         SceneManager.LoadScene("Scene");
         
         // Trik tambahan: Anda juga bisa memanggilnya menggunakan angka Index-nya langsung (anti-typo)
