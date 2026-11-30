@@ -41,6 +41,14 @@ public class PlayerMovement : MonoBehaviour
 
     void Update()
     {
+        // Kunci gerak dan serangan saat dialog sedang aktif
+        if (DialogueManager.Instance != null && DialogueManager.Instance.isDialogueActive)
+        {
+            movement = Vector2.zero;
+            if (anim != null) anim.SetFloat("Speed", 0f);
+            return;
+        }
+
         movement = moveAction.ReadValue<Vector2>();
 
         // Hanya boleh ganti arah hadap dan jalan JIKA TIDAK SEDANG MENEBAS
