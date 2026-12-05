@@ -5,10 +5,8 @@ public class MainMenuManager : MonoBehaviour
 {
     public void KlikNewGame()
     {
+        StoryManager.HasBlessing = false;
         SceneManager.LoadScene("Scene");
-        
-        // Trik tambahan: Anda juga bisa memanggilnya menggunakan angka Index-nya langsung (anti-typo)
-        // SceneManager.LoadScene(1);
     }
 
     public void KlikContinue()
