@@ -1,0 +1,743 @@
+fileFormatVersion: 2
+guid: 965b02415ab4438488044faf4eb501ef
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1474999723722268124
+    second: cast_sheet_4baris_0
+  - first:
+      213: 713579672409792927
+    second: cast_sheet_4baris_1
+  - first:
+      213: 3249344201151075305
+    second: cast_sheet_4baris_2
+  - first:
+      213: 2384533834436468166
+    second: cast_sheet_4baris_3
+  - first:
+      213: -6889926256421196179
+    second: cast_sheet_4baris_4
+  - first:
+      213: -5945125343336569575
+    second: cast_sheet_4baris_5
+  - first:
+      213: -650523959877292212
+    second: cast_sheet_4baris_6
+  - first:
+      213: -5525422868435161095
+    second: cast_sheet_4baris_7
+  - first:
+      213: 346130802936216772
+    second: cast_sheet_4baris_8
+  - first:
+      213: 6466898344966742721
+    second: cast_sheet_4baris_9
+  - first:
+      213: -1392353459713264336
+    second: cast_sheet_4baris_10
+  - first:
+      213: 4354186764487253295
+    second: cast_sheet_4baris_11
+  - first:
+      213: 1357632392863018041
+    second: cast_sheet_4baris_12
+  - first:
+      213: 808617295233510725
+    second: cast_sheet_4baris_13
+  - first:
+      213: 6348889391493848712
+    second: cast_sheet_4baris_14
+  - first:
+      213: -4897075878758963862
+    second: cast_sheet_4baris_15
+  - first:
+      213: 5039426963702533793
+    second: cast_sheet_4baris_16
+  - first:
+      213: 3733539090157053819
+    second: cast_sheet_4baris_17
+  - first:
+      213: -1312855030963209234
+    second: cast_sheet_4baris_18
+  - first:
+      213: 5719333321959155227
+    second: cast_sheet_4baris_19
+  - first:
+      213: -7131029870367900729
+    second: cast_sheet_4baris_20
+  - first:
+      213: -5547534601962511613
+    second: cast_sheet_4baris_21
+  - first:
+      213: 3429434767335594016
+    second: cast_sheet_4baris_22
+  - first:
+      213: 1502292829607698711
+    second: cast_sheet_4baris_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cast_sheet_4baris_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 385
+        width: 87
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4222cbfe09fb78be0800000000000000
+      internalID: -1474999723722268124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cast_sheet_4baris_1
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 385
+        width: 91
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f91ecec6ee427e900800000000000000
+      internalID: 713579672409792927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cast_sheet_4baris_2
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 385
+        width: 91
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3d59ec55df71d20800000000000000
+      internalID: 3249344201151075305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cast_sheet_4baris_3
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 385
+        width: 90
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cd5c7c73e0971120800000000000000
+      internalID: 2384533834436468166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cast_sheet_4baris_4
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 385
+        width: 89
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ea06df2901260a0800000000000000
+      internalID: -6889926256421196179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cast_sheet_4baris_5
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 385
+        width: 86
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9156045bffbae7da0800000000000000
+      internalID: -5945125343336569575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cast_sheet_4baris_6
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 257
+        width: 71
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f22a5b7efd8f6f0800000000000000
+      internalID: -650523959877292212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cast_sheet_4baris_7
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 257
+        width: 84
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff2a151d21c153b0800000000000000
+      internalID: -5525422868435161095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cast_sheet_4baris_8
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 257
+        width: 79
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc75d2a124bdc400800000000000000
+      internalID: 346130802936216772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cast_sheet_4baris_9
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 257
+        width: 81
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2ed4a18c90fb950800000000000000
+      internalID: 6466898344966742721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cast_sheet_4baris_10
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 257
+        width: 87
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0353108c7ed5dace0800000000000000
+      internalID: -1392353459713264336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cast_sheet_4baris_11
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 257
+        width: 74
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d58f6facd2d6c30800000000000000
+      internalID: 4354186764487253295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cast_sheet_4baris_12
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 129
+        width: 78
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ce920e77747d210800000000000000
+      internalID: 1357632392863018041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cast_sheet_4baris_13
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 129
+        width: 89
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54d61a15529c83b00800000000000000
+      internalID: 808617295233510725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cast_sheet_4baris_14
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 129
+        width: 88
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88e9c328349cb1850800000000000000
+      internalID: 6348889391493848712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cast_sheet_4baris_15
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 129
+        width: 90
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6520702f671a0cb0800000000000000
+      internalID: -4897075878758963862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cast_sheet_4baris_16
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 129
+        width: 100
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aec30b9f14afe540800000000000000
+      internalID: 5039426963702533793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cast_sheet_4baris_17
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 129
+        width: 79
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b77a8d7750230d330800000000000000
+      internalID: 3733539090157053819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cast_sheet_4baris_18
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1
+        width: 88
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb7add1e4dc7cde0800000000000000
+      internalID: -1312855030963209234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cast_sheet_4baris_19
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 1
+        width: 90
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b162e6f9a572f5f40800000000000000
+      internalID: 5719333321959155227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cast_sheet_4baris_20
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 1
+        width: 87
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb750e5d1e790d90800000000000000
+      internalID: -7131029870367900729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cast_sheet_4baris_21
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 1
+        width: 86
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30326deeba23303b0800000000000000
+      internalID: -5547534601962511613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cast_sheet_4baris_22
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 1
+        width: 90
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 028996f30ccc79f20800000000000000
+      internalID: 3429434767335594016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cast_sheet_4baris_23
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 1
+        width: 90
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71122697e5739d410800000000000000
+      internalID: 1502292829607698711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cast_sheet_4baris_0: -1474999723722268124
+      cast_sheet_4baris_1: 713579672409792927
+      cast_sheet_4baris_10: -1392353459713264336
+      cast_sheet_4baris_11: 4354186764487253295
+      cast_sheet_4baris_12: 1357632392863018041
+      cast_sheet_4baris_13: 808617295233510725
+      cast_sheet_4baris_14: 6348889391493848712
+      cast_sheet_4baris_15: -4897075878758963862
+      cast_sheet_4baris_16: 5039426963702533793
+      cast_sheet_4baris_17: 3733539090157053819
+      cast_sheet_4baris_18: -1312855030963209234
+      cast_sheet_4baris_19: 5719333321959155227
+      cast_sheet_4baris_2: 3249344201151075305
+      cast_sheet_4baris_20: -7131029870367900729
+      cast_sheet_4baris_21: -5547534601962511613
+      cast_sheet_4baris_22: 3429434767335594016
+      cast_sheet_4baris_23: 1502292829607698711
+      cast_sheet_4baris_3: 2384533834436468166
+      cast_sheet_4baris_4: -6889926256421196179
+      cast_sheet_4baris_5: -5945125343336569575
+      cast_sheet_4baris_6: -650523959877292212
+      cast_sheet_4baris_7: -5525422868435161095
+      cast_sheet_4baris_8: 346130802936216772
+      cast_sheet_4baris_9: 6466898344966742721
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -350,9 +350,9 @@ Camera:
     y: 0
     width: 1
     height: 1
-  near clip plane: 0.3
-  far clip plane: 1000
-  field of view: 60
+  near clip plane: 0.1
+  far clip plane: 5000
+  field of view: 40
   orthographic: 1
   orthographic size: 5.8
   m_Depth: 0
@@ -379,7 +379,7 @@ Transform:
   m_GameObject: {fileID: 776876784}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -2, z: -10}
+  m_LocalPosition: {x: 0, y: -3.5, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -396,6 +396,22 @@ PrefabInstance:
     - target: {fileID: 4265185135087999, guid: 10855bd55b780b7428437e2cc971244e, type: 3}
       propertyPath: m_Name
       value: PlayerHUDCanvas
+      objectReference: {fileID: 0}
+    - target: {fileID: 1203815196475055334, guid: 10855bd55b780b7428437e2cc971244e, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 4293456631
+      objectReference: {fileID: 0}
+    - target: {fileID: 1203815196475055334, guid: 10855bd55b780b7428437e2cc971244e, type: 3}
+      propertyPath: m_TextStyleHashCode
+      value: -1183493901
+      objectReference: {fileID: 0}
+    - target: {fileID: 1456718087218980358, guid: 10855bd55b780b7428437e2cc971244e, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 4283615730
+      objectReference: {fileID: 0}
+    - target: {fileID: 1456718087218980358, guid: 10855bd55b780b7428437e2cc971244e, type: 3}
+      propertyPath: m_TextStyleHashCode
+      value: -1183493901
       objectReference: {fileID: 0}
     - target: {fileID: 3779772677081470804, guid: 10855bd55b780b7428437e2cc971244e, type: 3}
       propertyPath: m_Pivot.x
@@ -476,6 +492,18 @@ PrefabInstance:
     - target: {fileID: 3779772677081470804, guid: 10855bd55b780b7428437e2cc971244e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4351680895879807853, guid: 10855bd55b780b7428437e2cc971244e, type: 3}
+      propertyPath: m_AdditionalShaderChannelsFlag
+      value: 25
+      objectReference: {fileID: 0}
+    - target: {fileID: 5414451650043577376, guid: 10855bd55b780b7428437e2cc971244e, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 4283615730
+      objectReference: {fileID: 0}
+    - target: {fileID: 5414451650043577376, guid: 10855bd55b780b7428437e2cc971244e, type: 3}
+      propertyPath: m_TextStyleHashCode
+      value: -1183493901
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -5258,6 +5286,7 @@ GameObject:
   - component: {fileID: 1033707301}
   - component: {fileID: 1033707300}
   - component: {fileID: 1033707299}
+  - component: {fileID: 1033707306}
   m_Layer: 0
   m_Name: DemonKing_Malakor
   m_TagString: Untagged
@@ -5298,7 +5327,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ac9a90020d7992a4e806ab267878b3fe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossHealth
-  bossDisplayName: RAJA IBLIS MALAKOR
+  bossDisplayName: ZERATHUL
   maxHealth: 45
   victoryLines:
   - speakerName: Raja Iblis Malakor
@@ -5381,7 +5410,7 @@ Animator:
   m_GameObject: {fileID: 1033707298}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 1164659b26942bf4a84d817741d1091b, type: 2}
+  m_Controller: {fileID: 9100000, guid: 2fda1b836b4facb409b21d24b9650796, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -5442,7 +5471,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 3
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -4887252406465598184, guid: 20369eb10ca227f43b3cc426da56308e, type: 3}
+  m_Sprite: {fileID: 4830760623052682018, guid: 0ce97489f7c1bb1468e61d7bcd8749da, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -5468,6 +5497,23 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1033707306
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1033707298}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3afbfbfede087e445b7dd4cc9a0004fe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ZerathulAnimation
+  attackDuration: 0.5
+  castDuration: 0.6
+  deathDuration: 1.2
+  testKeys: 0
+  testSpeed: 2
 --- !u!1 &1266333483
 GameObject:
   m_ObjectHideFlags: 0
@@ -11757,7 +11803,7 @@ MonoBehaviour:
     m_Value: 0
   OutputChannel: 1
   StandbyUpdate: 2
-  m_StreamingVersion: 0
+  m_StreamingVersion: 20241001
   m_LegacyPriority: 0
   Target:
     TrackingTarget: {fileID: 865451159}

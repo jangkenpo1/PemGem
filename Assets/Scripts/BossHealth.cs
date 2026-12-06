@@ -15,6 +15,7 @@ public class BossHealth : MonoBehaviour
     private SpriteRenderer spriteRenderer;
     private Animator anim;
     private DemonKingBoss bossAI;
+    private ZerathulAnimation zer;
     private Color baseTint = Color.white;
     private Coroutine flashCoroutine;
 
@@ -24,6 +25,7 @@ public class BossHealth : MonoBehaviour
         spriteRenderer = GetComponent<SpriteRenderer>();
         anim = GetComponent<Animator>();
         bossAI = GetComponent<DemonKingBoss>();
+        zer = GetComponent<ZerathulAnimation>();
     }
 
     public void TakeDamage(int amount)
@@ -83,7 +85,11 @@ public class BossHealth : MonoBehaviour
             col.enabled = false;
         }
 
-        if (anim != null)
+        if (zer != null)
+        {
+            zer.Die();
+        }
+        else if (anim != null)
         {
             anim.SetBool("IsMoving", false);
             anim.SetTrigger("Die");

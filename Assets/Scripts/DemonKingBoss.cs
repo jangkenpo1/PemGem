@@ -25,6 +25,7 @@ public class DemonKingBoss : MonoBehaviour
     private SpriteRenderer sr;
     private BossHealth health;
     private Rigidbody2D rb;
+    private ZerathulAnimation zer;
 
     private bool isPerformingAction = false;
     private float nextSpecialTime = 0f;
@@ -40,6 +41,13 @@ public class DemonKingBoss : MonoBehaviour
         sr = GetComponent<SpriteRenderer>();
         health = GetComponent<BossHealth>();
         rb = GetComponent<Rigidbody2D>();
+        zer = GetComponent<ZerathulAnimation>();
+        if (zer != null)
+        {
+            zer.testKeys = false;
+            ZerathulAI ai = GetComponent<ZerathulAI>();
+            if (ai != null) ai.enabled = false;
+        }
         if (rb != null)
         {
             rb.useFullKinematicContacts = true;
@@ -73,7 +81,7 @@ public class DemonKingBoss : MonoBehaviour
         shouldChase = false;
         StopAllCoroutines();
         if (rb != null) rb.linearVelocity = Vector2.zero;
-        if (anim != null) anim.SetBool("IsMoving", false);
+        if (anim != null) SetMoving(false);
     }
 
     private void Update()
@@ -83,7 +91,7 @@ public class DemonKingBoss : MonoBehaviour
         if (!isBattleActive || (health != null && health.isDead)) return;
         if (DialogueManager.Instance != null && DialogueManager.Instance.isDialogueActive)
         {
-            if (anim != null) anim.SetBool("IsMoving", false);
+            if (anim != null) SetMoving(false);
             return;
         }
         if (player == null)
@@ -96,7 +104,7 @@ public class DemonKingBoss : MonoBehaviour
         PlayerHealth ph = player.GetComponent<PlayerHealth>();
         if (ph != null && ph.isDead)
         {
-            if (anim != null) anim.SetBool("IsMoving", false);
+            if (anim != null) SetMoving(false);
             return;
         }
 
@@ -104,7 +112,11 @@ public class DemonKingBoss : MonoBehaviour
 
         // Arah hadap Boss
         float dx = player.position.x - transform.position.x;
-        if (Mathf.Abs(dx) > 0.15f)
+        if (zer != null)
+        {
+            zer.Face(player.position - transform.position);
+        }
+        else if (Mathf.Abs(dx) > 0.15f)
         {
             float sx = Mathf.Abs(transform.localScale.x);
             transform.localScale = new Vector3(dx < 0 ? -sx : sx, transform.localScale.y, 1f);
@@ -143,11 +155,11 @@ public class DemonKingBoss : MonoBehaviour
             shouldChase = true;
             chaseTarget = player.position;
             currentMoveSpeed = p2 ? phase2MoveSpeed : phase1MoveSpeed;
-            if (anim != null) anim.SetBool("IsMoving", true);
+            if (anim != null) SetMoving(true);
         }
         else
         {
-            if (anim != null) anim.SetBool("IsMoving", false);
+            if (anim != null) SetMoving(false);
         }
     }
 
@@ -169,8 +181,8 @@ public class DemonKingBoss : MonoBehaviour
         isPerformingAction = true;
         if (anim != null)
         {
-            anim.SetBool("IsMoving", false);
-            anim.SetTrigger("Attack");
+            SetMoving(false);
+            PlayAttack();
         }
 
         // Telegraph singkat sebelum tebasan mengenai pemain
@@ -211,8 +223,8 @@ public class DemonKingBoss : MonoBehaviour
         isPerformingAction = true;
         if (anim != null)
         {
-            anim.SetBool("IsMoving", false);
-            anim.SetTrigger("Cast");
+            SetMoving(false);
+            PlayCast();
         }
 
         yield return new WaitForSeconds(0.32f);
@@ -244,8 +256,8 @@ public class DemonKingBoss : MonoBehaviour
         isPerformingAction = true;
         if (anim != null)
         {
-            anim.SetBool("IsMoving", false);
-            anim.SetTrigger("Cast");
+            SetMoving(false);
+            PlayCast();
         }
 
         yield return new WaitForSeconds(0.28f);
@@ -295,5 +307,29 @@ public class DemonKingBoss : MonoBehaviour
         orbGo.transform.position = new Vector3(origin.x, origin.y, 0f);
         Projectile2D proj = orbGo.AddComponent<Projectile2D>();
         proj.Launch(dir, speed, 1, false, hellfireOrbSprite, Color.white, 1.1f);
+    }
+
+    // ---- Pembungkus animasi (Demon King lama / Zerathul) ----
+    private Vector2 ToPlayer()
+    {
+        return player != null ? (Vector2)(player.position - transform.position) : Vector2.down;
+    }
+
+    private void SetMoving(bool moving)
+    {
+        if (zer != null) zer.SetMove(moving ? ToPlayer() : Vector2.zero);
+        else if (anim != null) anim.SetBool("IsMoving", moving);
+    }
+
+    private void PlayAttack()
+    {
+        if (zer != null) zer.Attack(ToPlayer());
+        else if (anim != null) anim.SetTrigger("Attack");
+    }
+
+    private void PlayCast()
+    {
+        if (zer != null) zer.Cast(ToPlayer());
+        else if (anim != null) anim.SetTrigger("Cast");
     }
 }
