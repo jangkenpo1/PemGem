@@ -5,11 +5,8 @@ public class MainMenuManager : MonoBehaviour
 {
     public void KlikNewGame()
     {
-        // Ubah tulisan "SampleScene" menjadi "Scene" sesuai dengan yang ada di daftar
+        StoryManager.HasBlessing = false;
         SceneManager.LoadScene("Scene");
-        
-        // Trik tambahan: Anda juga bisa memanggilnya menggunakan angka Index-nya langsung (anti-typo)
-        // SceneManager.LoadScene(1);
     }
 
     public void KlikContinue()
