@@ -1,0 +1,1783 @@
+fileFormatVersion: 2
+guid: 0ce97489f7c1bb1468e61d7bcd8749da
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4830760623052682018
+    second: zerathul_spritesheet_12baris_0
+  - first:
+      213: 5355087576870181674
+    second: zerathul_spritesheet_12baris_1
+  - first:
+      213: -6325505563897815049
+    second: zerathul_spritesheet_12baris_2
+  - first:
+      213: -8573757023605309022
+    second: zerathul_spritesheet_12baris_3
+  - first:
+      213: -1645990495608533842
+    second: zerathul_spritesheet_12baris_4
+  - first:
+      213: 8806963367898801110
+    second: zerathul_spritesheet_12baris_5
+  - first:
+      213: 7560367093811283519
+    second: zerathul_spritesheet_12baris_6
+  - first:
+      213: -6516664214568512370
+    second: zerathul_spritesheet_12baris_7
+  - first:
+      213: 8779124987813904227
+    second: zerathul_spritesheet_12baris_8
+  - first:
+      213: 6950242939328464800
+    second: zerathul_spritesheet_12baris_9
+  - first:
+      213: 6802635183218496117
+    second: zerathul_spritesheet_12baris_10
+  - first:
+      213: 8499631018587802078
+    second: zerathul_spritesheet_12baris_11
+  - first:
+      213: 5764047729763351833
+    second: zerathul_spritesheet_12baris_12
+  - first:
+      213: 6191825166287163597
+    second: zerathul_spritesheet_12baris_13
+  - first:
+      213: -1306539475569576849
+    second: zerathul_spritesheet_12baris_14
+  - first:
+      213: 4670012325079980297
+    second: zerathul_spritesheet_12baris_15
+  - first:
+      213: -7331515273973956421
+    second: zerathul_spritesheet_12baris_16
+  - first:
+      213: 442315816942054942
+    second: zerathul_spritesheet_12baris_17
+  - first:
+      213: -5738092148233422568
+    second: zerathul_spritesheet_12baris_18
+  - first:
+      213: -6700509519338753206
+    second: zerathul_spritesheet_12baris_19
+  - first:
+      213: -2115001693089917656
+    second: zerathul_spritesheet_12baris_20
+  - first:
+      213: -5681160417977849247
+    second: zerathul_spritesheet_12baris_21
+  - first:
+      213: -6833154038540006645
+    second: zerathul_spritesheet_12baris_22
+  - first:
+      213: 3878105257667006364
+    second: zerathul_spritesheet_12baris_23
+  - first:
+      213: 7216716327785221416
+    second: zerathul_spritesheet_12baris_24
+  - first:
+      213: -1915077941098035269
+    second: zerathul_spritesheet_12baris_25
+  - first:
+      213: -5126277193528735818
+    second: zerathul_spritesheet_12baris_26
+  - first:
+      213: 6157818500695822241
+    second: zerathul_spritesheet_12baris_27
+  - first:
+      213: -3475384029319943668
+    second: zerathul_spritesheet_12baris_28
+  - first:
+      213: 5830287579417122214
+    second: zerathul_spritesheet_12baris_29
+  - first:
+      213: 3875355778279925181
+    second: zerathul_spritesheet_12baris_30
+  - first:
+      213: -7577474534214375587
+    second: zerathul_spritesheet_12baris_31
+  - first:
+      213: -3743495590767229473
+    second: zerathul_spritesheet_12baris_32
+  - first:
+      213: 4158522906569430263
+    second: zerathul_spritesheet_12baris_33
+  - first:
+      213: -1184069527360780611
+    second: zerathul_spritesheet_12baris_34
+  - first:
+      213: 70959646022700058
+    second: zerathul_spritesheet_12baris_35
+  - first:
+      213: 7029874361306449044
+    second: zerathul_spritesheet_12baris_36
+  - first:
+      213: -191864350561906465
+    second: zerathul_spritesheet_12baris_37
+  - first:
+      213: 1081716639145655647
+    second: zerathul_spritesheet_12baris_38
+  - first:
+      213: 6444432628182080846
+    second: zerathul_spritesheet_12baris_39
+  - first:
+      213: -8859259077280309064
+    second: zerathul_spritesheet_12baris_40
+  - first:
+      213: -2708953396115061826
+    second: zerathul_spritesheet_12baris_41
+  - first:
+      213: 1415238605138743795
+    second: zerathul_spritesheet_12baris_42
+  - first:
+      213: -4741565449384471612
+    second: zerathul_spritesheet_12baris_43
+  - first:
+      213: -2068729467660786709
+    second: zerathul_spritesheet_12baris_44
+  - first:
+      213: -1429131863484089527
+    second: zerathul_spritesheet_12baris_45
+  - first:
+      213: 5671206474778408346
+    second: zerathul_spritesheet_12baris_46
+  - first:
+      213: 1583215372654486761
+    second: zerathul_spritesheet_12baris_47
+  - first:
+      213: -4919948247512908445
+    second: zerathul_spritesheet_12baris_48
+  - first:
+      213: 3696862573554308306
+    second: zerathul_spritesheet_12baris_49
+  - first:
+      213: -8681513485393799816
+    second: zerathul_spritesheet_12baris_50
+  - first:
+      213: 1499988870605882161
+    second: zerathul_spritesheet_12baris_51
+  - first:
+      213: 1019119212152751202
+    second: zerathul_spritesheet_12baris_52
+  - first:
+      213: 8544162696481836217
+    second: zerathul_spritesheet_12baris_53
+  - first:
+      213: 8399340172742370085
+    second: zerathul_spritesheet_12baris_54
+  - first:
+      213: 806665003740786030
+    second: zerathul_spritesheet_12baris_55
+  - first:
+      213: -8338943099295039193
+    second: zerathul_spritesheet_12baris_56
+  - first:
+      213: -5998807056260374163
+    second: zerathul_spritesheet_12baris_57
+  - first:
+      213: 935301368325695805
+    second: zerathul_spritesheet_12baris_58
+  - first:
+      213: 1702869359560306149
+    second: zerathul_spritesheet_12baris_59
+  - first:
+      213: 3780385387359413358
+    second: zerathul_spritesheet_12baris_60
+  - first:
+      213: 5619748773215335121
+    second: zerathul_spritesheet_12baris_61
+  - first:
+      213: -7393324866426741051
+    second: zerathul_spritesheet_12baris_62
+  - first:
+      213: -5041707780160740211
+    second: zerathul_spritesheet_12baris_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1409
+        width: 96
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223fff3313f4a0340800000000000000
+      internalID: 4830760623052682018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_1
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 1409
+        width: 96
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2b547857c7115a40800000000000000
+      internalID: 5355087576870181674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_2
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1409
+        width: 96
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff1d1f143a4738a0800000000000000
+      internalID: -6325505563897815049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_3
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1409
+        width: 96
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1ce79a965e30980800000000000000
+      internalID: -8573757023605309022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_4
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1281
+        width: 79
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eac85957d544829e0800000000000000
+      internalID: -1645990495608533842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_5
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 1281
+        width: 74
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d36c75958e983a70800000000000000
+      internalID: 8806963367898801110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_6
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 1281
+        width: 76
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f368c26b0d1dbe860800000000000000
+      internalID: 7560367093811283519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_7
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 1281
+        width: 76
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e84d4227c682095a0800000000000000
+      internalID: -6516664214568512370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_8
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 1281
+        width: 75
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36f3761a9a7b5d970800000000000000
+      internalID: 8779124987813904227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_9
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 1281
+        width: 78
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a7075d1129347060800000000000000
+      internalID: 6950242939328464800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_10
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1153
+        width: 84
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 572105048a0d76e50800000000000000
+      internalID: 6802635183218496117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_11
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 1153
+        width: 87
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed941d0e061c4f570800000000000000
+      internalID: 8499631018587802078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_12
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 1153
+        width: 81
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91df0f8fed20eff40800000000000000
+      internalID: 5764047729763351833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_13
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 1153
+        width: 86
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc0dedbde28cde550800000000000000
+      internalID: 6191825166287163597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_14
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 1153
+        width: 84
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6476a1f44d3edde0800000000000000
+      internalID: -1306539475569576849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_15
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 1153
+        width: 84
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 909961587773fc040800000000000000
+      internalID: 4670012325079980297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_16
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1025
+        width: 101
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb08e6dc3b9314a90800000000000000
+      internalID: -7331515273973956421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_17
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 1025
+        width: 105
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e2e5b54eb632600800000000000000
+      internalID: 442315816942054942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_18
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 1025
+        width: 105
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 819b618c7933e50b0800000000000000
+      internalID: -5738092148233422568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_19
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 1025
+        width: 101
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a43b0bdc7120303a0800000000000000
+      internalID: -6700509519338753206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_20
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 897
+        width: 87
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82596087a2106a2e0800000000000000
+      internalID: -2115001693089917656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_21
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 897
+        width: 85
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16aab6e23b67821b0800000000000000
+      internalID: -5681160417977849247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_22
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 897
+        width: 86
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0b0c450b92cb21a0800000000000000
+      internalID: -6833154038540006645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_23
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 897
+        width: 86
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f01dc4f2cc1d530800000000000000
+      internalID: 3878105257667006364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_24
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 897
+        width: 85
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d466aa34de62460800000000000000
+      internalID: 7216716327785221416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_25
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 897
+        width: 86
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb74aa352c64c65e0800000000000000
+      internalID: -1915077941098035269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_26
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 769
+        width: 95
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b7888b7d0ecbd8b0800000000000000
+      internalID: -5126277193528735818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_27
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 769
+        width: 93
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1af8d450d47f47550800000000000000
+      internalID: 6157818500695822241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_28
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 769
+        width: 90
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0aa15283a4f4cfc0800000000000000
+      internalID: -3475384029319943668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_29
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 769
+        width: 98
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5978dc9a759e050800000000000000
+      internalID: 5830287579417122214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_30
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 769
+        width: 98
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db5e1ae3c8708c530800000000000000
+      internalID: 3875355778279925181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_31
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 769
+        width: 92
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d57659dee0767d690800000000000000
+      internalID: -7577474534214375587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_32
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 641
+        width: 71
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd50416189e6c0cc0800000000000000
+      internalID: -3743495590767229473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_33
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 641
+        width: 71
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f4556cfc8a06b930800000000000000
+      internalID: 4158522906569430263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_34
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 641
+        width: 71
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db6cb40d907519fe0800000000000000
+      internalID: -1184069527360780611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_35
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 641
+        width: 71
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c029e0c691cf000800000000000000
+      internalID: 70959646022700058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_36
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 385
+        width: 87
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4940c495c712f8160800000000000000
+      internalID: 7029874361306449044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_37
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 513
+        width: 77
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd052b3c36c565df0800000000000000
+      internalID: -191864350561906465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_38
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 513
+        width: 72
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5df7e75d87030f00800000000000000
+      internalID: 1081716639145655647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_39
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 513
+        width: 76
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ddabdc4593f6950800000000000000
+      internalID: 6444432628182080846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_40
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 513
+        width: 73
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b06d8dbec69d0580800000000000000
+      internalID: -8859259077280309064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_41
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 513
+        width: 80
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb349772d3dd76ad0800000000000000
+      internalID: -2708953396115061826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_42
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 385
+        width: 81
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f1d6bb5300f3a310800000000000000
+      internalID: 1415238605138743795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_43
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 513
+        width: 72
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c35c2e7853923eb0800000000000000
+      internalID: -4741565449384471612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_44
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 385
+        width: 89
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be322bf72856a43e0800000000000000
+      internalID: -2068729467660786709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_45
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 385
+        width: 103
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94bb6db5424ba2ce0800000000000000
+      internalID: -1429131863484089527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_46
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 385
+        width: 112
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95ff01dd3c24be40800000000000000
+      internalID: 5671206474778408346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_47
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 385
+        width: 88
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e422024ef5b8f510800000000000000
+      internalID: 1583215372654486761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_48
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 257
+        width: 76
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36dffa9c225d8bbb0800000000000000
+      internalID: -4919948247512908445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_49
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 257
+        width: 76
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d414208ce4ed4330800000000000000
+      internalID: 3696862573554308306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_50
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 257
+        width: 75
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 875d65e4b71158780800000000000000
+      internalID: -8681513485393799816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_51
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 257
+        width: 76
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 133c0873ee701d410800000000000000
+      internalID: 1499988870605882161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_52
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 129
+        width: 66
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26404202683a42e00800000000000000
+      internalID: 1019119212152751202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_53
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 129
+        width: 68
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc81fa14b6f29670800000000000000
+      internalID: 8544162696481836217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_54
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 129
+        width: 74
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5232affa263709470800000000000000
+      internalID: 8399340172742370085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_55
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 129
+        width: 69
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d65b80c89d13b00800000000000000
+      internalID: 806665003740786030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_56
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 129
+        width: 70
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 721035cce6f164c80800000000000000
+      internalID: -8338943099295039193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_57
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 129
+        width: 71
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d616e7fe3c4ffbca0800000000000000
+      internalID: -5998807056260374163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_58
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 1
+        width: 67
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d396df893abdafc00800000000000000
+      internalID: 935301368325695805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_59
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 1
+        width: 80
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed2d7b09aec1a710800000000000000
+      internalID: 1702869359560306149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_60
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 1
+        width: 86
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64a2affa70a67430800000000000000
+      internalID: 3780385387359413358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_61
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 1
+        width: 81
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d2ff6a0cbb5dfd40800000000000000
+      internalID: 5619748773215335121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_62
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 1
+        width: 71
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce529b9432a56990800000000000000
+      internalID: -7393324866426741051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zerathul_spritesheet_12baris_63
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 1
+        width: 70
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d84223e6c71480ab0800000000000000
+      internalID: -5041707780160740211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      zerathul_spritesheet_12baris_0: 4830760623052682018
+      zerathul_spritesheet_12baris_1: 5355087576870181674
+      zerathul_spritesheet_12baris_10: 6802635183218496117
+      zerathul_spritesheet_12baris_11: 8499631018587802078
+      zerathul_spritesheet_12baris_12: 5764047729763351833
+      zerathul_spritesheet_12baris_13: 6191825166287163597
+      zerathul_spritesheet_12baris_14: -1306539475569576849
+      zerathul_spritesheet_12baris_15: 4670012325079980297
+      zerathul_spritesheet_12baris_16: -7331515273973956421
+      zerathul_spritesheet_12baris_17: 442315816942054942
+      zerathul_spritesheet_12baris_18: -5738092148233422568
+      zerathul_spritesheet_12baris_19: -6700509519338753206
+      zerathul_spritesheet_12baris_2: -6325505563897815049
+      zerathul_spritesheet_12baris_20: -2115001693089917656
+      zerathul_spritesheet_12baris_21: -5681160417977849247
+      zerathul_spritesheet_12baris_22: -6833154038540006645
+      zerathul_spritesheet_12baris_23: 3878105257667006364
+      zerathul_spritesheet_12baris_24: 7216716327785221416
+      zerathul_spritesheet_12baris_25: -1915077941098035269
+      zerathul_spritesheet_12baris_26: -5126277193528735818
+      zerathul_spritesheet_12baris_27: 6157818500695822241
+      zerathul_spritesheet_12baris_28: -3475384029319943668
+      zerathul_spritesheet_12baris_29: 5830287579417122214
+      zerathul_spritesheet_12baris_3: -8573757023605309022
+      zerathul_spritesheet_12baris_30: 3875355778279925181
+      zerathul_spritesheet_12baris_31: -7577474534214375587
+      zerathul_spritesheet_12baris_32: -3743495590767229473
+      zerathul_spritesheet_12baris_33: 4158522906569430263
+      zerathul_spritesheet_12baris_34: -1184069527360780611
+      zerathul_spritesheet_12baris_35: 70959646022700058
+      zerathul_spritesheet_12baris_36: 7029874361306449044
+      zerathul_spritesheet_12baris_37: -191864350561906465
+      zerathul_spritesheet_12baris_38: 1081716639145655647
+      zerathul_spritesheet_12baris_39: 6444432628182080846
+      zerathul_spritesheet_12baris_4: -1645990495608533842
+      zerathul_spritesheet_12baris_40: -8859259077280309064
+      zerathul_spritesheet_12baris_41: -2708953396115061826
+      zerathul_spritesheet_12baris_42: 1415238605138743795
+      zerathul_spritesheet_12baris_43: -4741565449384471612
+      zerathul_spritesheet_12baris_44: -2068729467660786709
+      zerathul_spritesheet_12baris_45: -1429131863484089527
+      zerathul_spritesheet_12baris_46: 5671206474778408346
+      zerathul_spritesheet_12baris_47: 1583215372654486761
+      zerathul_spritesheet_12baris_48: -4919948247512908445
+      zerathul_spritesheet_12baris_49: 3696862573554308306
+      zerathul_spritesheet_12baris_5: 8806963367898801110
+      zerathul_spritesheet_12baris_50: -8681513485393799816
+      zerathul_spritesheet_12baris_51: 1499988870605882161
+      zerathul_spritesheet_12baris_52: 1019119212152751202
+      zerathul_spritesheet_12baris_53: 8544162696481836217
+      zerathul_spritesheet_12baris_54: 8399340172742370085
+      zerathul_spritesheet_12baris_55: 806665003740786030
+      zerathul_spritesheet_12baris_56: -8338943099295039193
+      zerathul_spritesheet_12baris_57: -5998807056260374163
+      zerathul_spritesheet_12baris_58: 935301368325695805
+      zerathul_spritesheet_12baris_59: 1702869359560306149
+      zerathul_spritesheet_12baris_6: 7560367093811283519
+      zerathul_spritesheet_12baris_60: 3780385387359413358
+      zerathul_spritesheet_12baris_61: 5619748773215335121
+      zerathul_spritesheet_12baris_62: -7393324866426741051
+      zerathul_spritesheet_12baris_63: -5041707780160740211
+      zerathul_spritesheet_12baris_7: -6516664214568512370
+      zerathul_spritesheet_12baris_8: 8779124987813904227
+      zerathul_spritesheet_12baris_9: 6950242939328464800
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
